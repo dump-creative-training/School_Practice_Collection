@@ -1,3 +1,4 @@
+using System.Linq;
 using UnityEngine;
 
 
@@ -12,11 +13,7 @@ namespace Prac
 
         public ItemMaster GetById(uint id)
         {
-            foreach (ItemMaster master in masters)
-            {
-                if (master.ItemId == id) return master;
-            }
-            return null;
+            return masters.FirstOrDefault(master => master.ItemId == id);
         }
     }
 }
