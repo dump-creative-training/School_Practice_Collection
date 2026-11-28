@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -25,9 +26,10 @@ namespace Prac.ItemList
 
         private void GenerateItemNodes()
         {
-            ItemMaster[] itemMasters = itemMasterTable.GetAll();
-            foreach (ItemMaster itemMaster in itemMasters)
+            foreach (KeyValuePair<uint, int> kvp in PossessionItemManager.Instance.PossessionItems)
             {
+                ItemMaster itemMaster = itemMasterTable.GetById(kvp.Key);
+                if (itemMaster == null) continue;
                 ItemListNode node = Instantiate(nodePrefab, listParent);
                 node.Initialize(itemMaster);
             }
