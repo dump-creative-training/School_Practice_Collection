@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-namespace Prac1.ItemList
+namespace Prac.ItemList
 {
     public class ItemListSceneController : MonoBehaviour
     {

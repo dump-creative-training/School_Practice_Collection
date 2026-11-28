@@ -1,4 +1,4 @@
-namespace Prac1
+namespace Prac
 {
     public class PossessionItemManager
     {

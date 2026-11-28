@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-namespace Prac1.ItemShop
+namespace Prac.ItemShop
 {
     public class ItemShopSceneController : MonoBehaviour
     {

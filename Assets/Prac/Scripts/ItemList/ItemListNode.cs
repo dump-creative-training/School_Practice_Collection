@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-namespace Prac1.ItemList
+namespace Prac.ItemList
 {
     public class ItemListNode : MonoBehaviour
     {

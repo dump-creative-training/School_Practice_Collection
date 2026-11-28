@@ -1,7 +1,7 @@
 using UnityEngine;
 
 
-namespace Prac1
+namespace Prac
 {
     [CreateAssetMenu(fileName = "ItemMasterTable", menuName = "Prac1/ItemMasterTable")]
     public class ItemMasterTable : ScriptableObject

@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Prac1
+namespace Prac
 {
     [Serializable]
     public class ItemMaster

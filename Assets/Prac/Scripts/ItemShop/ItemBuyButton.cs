@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Prac1.ItemShop
+namespace Prac.ItemShop
 {
     public class ItemBuyButton : MonoBehaviour
     {
