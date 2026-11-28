@@ -31,7 +31,7 @@ namespace Prac.ItemList
                 ItemMaster itemMaster = itemMasterTable.GetById(kvp.Key);
                 if (itemMaster == null) continue;
                 ItemListNode node = Instantiate(nodePrefab, listParent);
-                node.Initialize(itemMaster);
+                node.Initialize(itemMaster, kvp.Value);
             }
         }
 
